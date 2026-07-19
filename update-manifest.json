@@ -1,0 +1,12 @@
+{
+  "manifest": {
+    "version": "1.0.1",
+    "channel": "pilot",
+    "url": "https://github.com/ShikigamiTechnologies/Cypher-Releases/releases/download/v1.0.1/CypherSetup_v1.0.1.exe",
+    "sha256": "1835142ec8ffda3a7fef691524884951586d50e2fb08990fe86cb47f9b609a2d",
+    "size": 151691236,
+    "mandatory": false,
+    "notes": "Pilot rehearsal: signed in-app update, preservation backup, active-batch protection, and post-update health verification."
+  },
+  "signature": "ANkRWOlbnQjKus6WSLedln02F1D1GG3ei1w7/t6EIl9rhZHA5TOHct1YJhsGDoQxZTTHT9hRcYY7YfT8Pf8IDQ=="
+}
